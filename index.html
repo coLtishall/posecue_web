@@ -20,11 +20,31 @@
     <a class="header-cta" href="#explore">Explore the results <span aria-hidden="true">+</span></a>
   </header>
   <main>
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="paper-front" id="paper" aria-labelledby="paper-title">
+      <div class="front-heading">
+        <h1 id="paper-title"><span>PoseCue</span>: Beyond the Snapshot with<br> <b class="title-phrase">Intent-Grounded</b> Human Pose Editing</h1>
+        <p class="authors"><span>Shichen Huang<sup>1</sup></span> <span>Renlong Wu<sup>1</sup></span> <span>Bobin Liu<sup>1</sup></span> <span>Hanming Yin<sup>1</sup></span> <span>Shenghao Lin<sup>2</sup></span> <span>Qi Du<sup>2</sup></span> <span>Libo Hao<sup>2</sup></span> <span>Hongzhi Zhang<sup>1</sup></span> <span>Wangmeng Zuo<sup>1,*</sup></span></p><p class="affiliations"><sup>1</sup> Harbin Institute of Technology<br><sup>2</sup> China Mobile Communications Company Limited Research Institute</p><p class="corresponding">* Corresponding author</p>
+      </div>
+      <div class="overview-toolbar">
+        <div class="segmented" role="group" aria-label="Overview options">
+          <button type="button" data-overview="full" aria-pressed="true" class="active">Full figure</button>
+          <button type="button" data-overview="existing" aria-pressed="false">Existing methods</button>
+          <button type="button" data-overview="ours" aria-pressed="false">PoseCue</button>
+          <button type="button" data-overview="demo" aria-pressed="false">Photo demo</button>
+        </div>
+        <button type="button" class="subtle-button" id="expand-intro">Enlarge figure <span aria-hidden="true">⤢</span></button>
+      </div>
+      <figure id="intro-figure" data-view="full">
+        <button class="intro-frame" type="button" aria-label="Enlarge the full PoseCue overview" data-zoom="assets/intro.webp" data-caption="PoseCue · Refining a jump while preserving the intended motion">
+          <img src="assets/intro.webp" width="4000" height="2262" fetchpriority="high" alt="Three editing methods change the arm gesture or the jump. PoseCue learns how poses evolve in videos and uses a predicted skeleton to bend the knees while keeping the hands clasped.">
+        </button>
+        <figcaption aria-live="polite">PoseCue bends the jumper’s knees while keeping her hands clasped. It learns how poses evolve in videos, then applies that knowledge to a single photo.</figcaption>
+      </figure>
+      <div class="hero" id="photo-demo" hidden>
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">✳</span> POSECUE / AUTONOMOUS POSE IMPROVEMENT</p>
-        <h1 id="hero-title">Beyond<br><span>the snapshot.</span></h1>
+        <h2 id="hero-title">Beyond<br><span>the snapshot.</span></h2>
         <p class="hero-subtitle">Intent-Grounded Human Pose Editing</p>
         <p class="hero-description">A more complete pose. The same intended action.<br>One portrait. No instructions. No target pose.</p>
         <div class="hero-actions"><a class="button primary" href="#showcase">Discover PoseCue <span aria-hidden="true">+</span></a><a class="text-link" href="#method">Behind the method</a></div>
@@ -43,11 +63,10 @@
         <span class="stage-label label-top"><span aria-hidden="true">⌁</span> A new perspective</span>
         <span class="stage-label label-bottom"><span class="mini-mark" aria-hidden="true">✳</span> SAME MOMENT. REFINED POSE.</span>
       </div>
-      <div class="hero-foot"><span>AUTONOMOUS PLANNING · INTENT-PRESERVING EDITING</span><span>SCROLL TO EXPLORE <i aria-hidden="true"></i></span></div>
+    </div>
+      <div class="paper-links"><a href="#abstract">Abstract</a><a href="#evaluation">Quantitative results</a><a href="#citation">Citation</a><span>Code &amp; models · Coming soon</span></div>
     </section>
-
-    <section class="section paper-overview" id="paper">
-      <div class="paper-heading reveal"><p class="eyebrow">THE RESEARCH</p><h2>PoseCue: Beyond the Snapshot with<br>Intent-Grounded Human Pose Editing</h2><p class="authors">Shichen Huang<sup>1</sup> · Renlong Wu<sup>1</sup> · Bobin Liu<sup>1</sup> · Hanming Yin<sup>1</sup> · Shenghao Lin<sup>2</sup><br>Qi Du<sup>2</sup> · Libo Hao<sup>2</sup> · Hongzhi Zhang<sup>1</sup> · Wangmeng Zuo<sup>1,*</sup></p><p class="affiliations"><sup>1</sup> Harbin Institute of Technology<br><sup>2</sup> China Mobile Communications Company Limited Research Institute</p><p class="corresponding">* Corresponding author</p><div class="paper-links"><a href="#abstract">Abstract</a><a href="#evaluation">Quantitative results</a><a href="#citation">Citation</a><span>Code & models · Coming soon</span></div></div>
+    <section class="section paper-overview" aria-label="Abstract">
       <div class="abstract-layout reveal" id="abstract"><div><p class="eyebrow">THE IDEA</p><h3>The moment you meant<br>to capture.</h3><p class="abstract-lead">A photograph freezes a moment.<br>PoseCue learns from what came before and after.</p></div><div class="abstract-copy"><p>Portrait photographs may capture incomplete or awkward poses that do not fully express the intended action, yet existing methods offer limited support for autonomously identifying and correcting such deficiencies. We introduce <strong>Autonomous Pose Improvement (API)</strong> to enhance pose expressiveness after capture while preserving the intended action, subject identity, and scene content. By automating pose analysis and refinement, API allows users to improve a single photograph without providing editing instructions, region annotations, or target poses.</p><details><summary>Read the full abstract <span aria-hidden="true">+</span></summary><p>Specifically, we propose PoseCue, which decouples autonomous pose planning from image editing through explicit skeleton conditioning. Its coarse-to-fine planner coordinates global posture and local joint adjustments. To mitigate the ambiguity caused by missing temporal context, PoseCue distills spatiotemporal pose-evolution priors from real-world action sequences into a single-image predictor and then integrates the predicted priors into the planner through stage-wise injection. We further establish the API benchmark from real-world videos by pairing frames requiring refinement with peak frames that depict the same intended action through more complete and natural poses. These pairs are organized into refinement groups that preserve temporal order to support learning pose evolution. Extensive experiments demonstrate that PoseCue outperforms state-of-the-art methods in pose improvement and intent preservation. The code, benchmark, and pretrained models will be publicly released.</p></details></div></div>
     </section>
 
