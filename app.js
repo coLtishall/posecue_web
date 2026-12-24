@@ -88,32 +88,6 @@ $('#hero-toggle').addEventListener('click', event => {
   button.children[1].classList.toggle('selected', !showInput);
 });
 
-
-const introFigure = $('#intro-figure');
-const introDescription = introFigure.querySelector('figcaption');
-const overviewCaptions = {
-  full: introDescription.textContent,
-  existing: 'Direct and VLM-guided edits move the hands away from their original position. Photo edit planning turns the jump into a standing pose.',
-  ours: 'The green path traces the jump toward its peak. PoseCue uses motion priors learned from videos to refine a single frame without changing the gesture.'
-};
-const overviewButtons = document.querySelectorAll('[data-overview]');
-overviewButtons.forEach(control => control.addEventListener('click', () => {
-  const view = control.dataset.overview;
-  const demo = view === 'demo';
-  overviewButtons.forEach(item => {
-    item.classList.toggle('active', item === control);
-    item.setAttribute('aria-pressed', String(item === control));
-  });
-  introFigure.hidden = demo;
-  $('#expand-intro').hidden = demo;
-  $('#photo-demo').hidden = !demo;
-  if (!demo) {
-    introFigure.dataset.view = view;
-    introDescription.textContent = overviewCaptions[view];
-  }
-}));
-$('#expand-intro').addEventListener('click', () => introFigure.querySelector('button').click());
-
 const lightbox = $('#lightbox');
 function openImage(src, caption) {
   $('#lightbox-image').src = src;

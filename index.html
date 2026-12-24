@@ -20,34 +20,14 @@
     <a class="header-cta" href="#explore">Explore the results <span aria-hidden="true">+</span></a>
   </header>
   <main>
-    <section class="paper-front" id="paper" aria-labelledby="paper-title">
-      <div class="front-heading">
-        <h1 id="paper-title"><span>PoseCue</span>: Beyond the Snapshot with<br> <b class="title-phrase">Intent-Grounded</b> Human Pose Editing</h1>
-        <p class="authors"><span>Shichen Huang<sup>1</sup></span> <span>Renlong Wu<sup>1</sup></span> <span>Bobin Liu<sup>1</sup></span> <span>Hanming Yin<sup>1</sup></span> <span>Shenghao Lin<sup>2</sup></span> <span>Qi Du<sup>2</sup></span> <span>Libo Hao<sup>2</sup></span> <span>Hongzhi Zhang<sup>1</sup></span> <span>Wangmeng Zuo<sup>1,*</sup></span></p><p class="affiliations"><sup>1</sup> Harbin Institute of Technology<br><sup>2</sup> China Mobile Communications Company Limited Research Institute</p><p class="corresponding">* Corresponding author</p>
-      </div>
-      <div class="overview-toolbar">
-        <div class="segmented" role="group" aria-label="Overview options">
-          <button type="button" data-overview="full" aria-pressed="true" class="active">Full figure</button>
-          <button type="button" data-overview="existing" aria-pressed="false">Existing methods</button>
-          <button type="button" data-overview="ours" aria-pressed="false">PoseCue</button>
-          <button type="button" data-overview="demo" aria-pressed="false">Photo demo</button>
-        </div>
-        <button type="button" class="subtle-button" id="expand-intro">Enlarge figure <span aria-hidden="true">⤢</span></button>
-      </div>
-      <figure id="intro-figure" data-view="full">
-        <button class="intro-frame" type="button" aria-label="Enlarge the full PoseCue overview" data-zoom="assets/intro.webp" data-caption="PoseCue · Refining a jump while preserving the intended motion">
-          <img src="assets/intro.webp" width="4000" height="2262" fetchpriority="high" alt="Three editing methods change the arm gesture or the jump. PoseCue learns how poses evolve in videos and uses a predicted skeleton to bend the knees while keeping the hands clasped.">
-        </button>
-        <figcaption aria-live="polite">PoseCue bends the jumper’s knees while keeping her hands clasped. It learns how poses evolve in videos, then applies that knowledge to a single photo.</figcaption>
-      </figure>
-      <div class="hero" id="photo-demo" hidden>
+    <section class="hero" id="photo-demo" aria-labelledby="hero-title">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
         <p class="eyebrow"><span class="tiny-cross" aria-hidden="true">✳</span> POSECUE / AUTONOMOUS POSE IMPROVEMENT</p>
         <h2 id="hero-title">Beyond<br><span>the snapshot.</span></h2>
         <p class="hero-subtitle">Intent-Grounded Human Pose Editing</p>
         <p class="hero-description">A more complete pose. The same intended action.<br>One portrait. No instructions. No target pose.</p>
-        <div class="hero-actions"><a class="button primary" href="#showcase">Discover PoseCue <span aria-hidden="true">+</span></a><a class="text-link" href="#method">Behind the method</a></div>
+        <div class="hero-actions"><a class="button primary" href="#paper">Discover PoseCue <span aria-hidden="true">+</span></a><a class="text-link" href="#method">Behind the method</a></div>
       </div>
       <div class="hero-stage" aria-label="PoseCue results preview">
         <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
@@ -55,7 +35,7 @@
         <figure class="floating-photo photo-right"><img src="assets/main-result/sample2/8-posecue.jpg" alt="PoseCue dance pose result" width="480" height="640"><figcaption>IN THE DETAILS</figcaption></figure>
         <div class="hero-main-photo">
           <img src="assets/main-result/others/sample2/0-input.jpg" alt="Original outdoor pose" class="hero-original" width="480" height="790">
-          <img src="assets/main-result/others/sample2/8-posecue.jpg" alt="PoseCue refined outdoor pose" class="hero-refined" width="480" height="790">
+          <img src="assets/main-result/others/sample2/8-posecue.jpg" alt="PoseCue refined outdoor pose" class="hero-refined" fetchpriority="high" width="480" height="790">
           <div class="viewfinder" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
           <span class="photo-caption">A LITTLE SHIFT.<br>A BETTER POSE.</span>
           <button id="hero-toggle" class="hero-toggle" type="button" aria-pressed="true"><span>Input</span><span class="selected">PoseCue</span></button>
@@ -63,7 +43,19 @@
         <span class="stage-label label-top"><span aria-hidden="true">⌁</span> A new perspective</span>
         <span class="stage-label label-bottom"><span class="mini-mark" aria-hidden="true">✳</span> SAME MOMENT. REFINED POSE.</span>
       </div>
-    </div>
+    </section>
+
+    <section class="paper-front" id="paper" aria-labelledby="paper-title">
+      <div class="front-heading">
+        <h1 id="paper-title"><span>PoseCue</span>: Beyond the Snapshot with<br> <b class="title-phrase">Intent-Grounded</b> Human Pose Editing</h1>
+        <p class="authors"><span>Shichen Huang<sup>1</sup></span> <span>Renlong Wu<sup>1</sup></span> <span>Bobin Liu<sup>1</sup></span> <span>Hanming Yin<sup>1</sup></span> <span>Shenghao Lin<sup>2</sup></span> <span>Qi Du<sup>2</sup></span> <span>Libo Hao<sup>2</sup></span> <span>Hongzhi Zhang<sup>1</sup></span> <span>Wangmeng Zuo<sup>1,*</sup></span></p><p class="affiliations"><sup>1</sup> Harbin Institute of Technology<br><sup>2</sup> China Mobile Communications Company Limited Research Institute</p><p class="corresponding">* Corresponding author</p>
+      </div>
+      <figure id="intro-figure">
+        <button class="intro-frame" type="button" aria-label="Enlarge the full PoseCue overview" data-zoom="assets/intro.webp" data-caption="PoseCue · Refining a jump while preserving the intended motion">
+          <img src="assets/intro.webp" width="4000" height="2262" loading="lazy" alt="Three editing methods change the arm gesture or the jump. PoseCue learns how poses evolve in videos and uses a predicted skeleton to bend the knees while keeping the hands clasped.">
+        </button>
+        <figcaption>PoseCue bends the jumper’s knees while keeping her hands clasped. It learns how poses evolve in videos, then applies that knowledge to a single photo.</figcaption>
+      </figure>
       <div class="paper-links"><a href="#abstract">Abstract</a><a href="#evaluation">Quantitative results</a><a href="#citation">Citation</a><span>Code &amp; models · Coming soon</span></div>
     </section>
     <section class="section paper-overview" aria-label="Abstract">
