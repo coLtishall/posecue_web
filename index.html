@@ -20,6 +20,43 @@
     <a class="header-cta" href="#explore">Explore the results <span aria-hidden="true">+</span></a>
   </header>
   <main>
+    <section class="paper-front" id="paper" aria-labelledby="paper-title">
+      <div class="front-heading">
+        <h1 id="paper-title"><span>PoseCue</span>: Beyond the Snapshot with<br> <b class="title-phrase">Intent-Grounded</b> Human Pose Editing</h1>
+        <p class="authors">
+          <span>Shichen Huang<sup>1,2</sup></span>
+          <span>Renlong Wu<sup>1,2</sup></span>
+          <span>Bobin Liu<sup>1,2</sup></span>
+          <span>Hanming Yin<sup>1,2</sup></span>
+          <span>Shenghao Lin<sup>3</sup></span><br>
+          <span>Qi Du<sup>3</sup></span>
+          <span>Libo Hao<sup>3</sup></span>
+          <span>Hongzhi Zhang<sup>1,2</sup></span>
+          <span>Wangmeng Zuo<sup>1,2*</sup></span>
+        </p>
+        <p class="affiliations">
+          <span><sup>1</sup>&nbsp;Harbin Institute of Technology</span>
+          <span><sup>2</sup>&nbsp;Pazhou Lab (Huangpu)</span>
+          <span><sup>3</sup>&nbsp;China Mobile Communications Company Limited Research Institute</span>
+        </p>
+        <div class="publication-links" role="group" aria-label="Paper and code">
+          <!-- On release, replace the placeholder attributes with href, target="_blank" and rel="noopener". -->
+          <a role="link" aria-disabled="true" tabindex="0" aria-label="arXiv paper, coming soon">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 2l15 20M7 3l9 8.5M8 13l8 8M19 3l-5.5 6M10.5 14L5 21"/>
+            </svg>
+            arXiv
+          </a>
+          <a role="link" aria-disabled="true" tabindex="0" aria-label="Code on GitHub, coming soon">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+            </svg>
+            Code
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section class="hero" id="photo-demo" aria-labelledby="hero-title">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="hero-copy">
@@ -27,7 +64,7 @@
         <h2 id="hero-title">Beyond<br><span>the snapshot.</span></h2>
         <p class="hero-subtitle">Intent-Grounded Human Pose Editing</p>
         <p class="hero-description">A more complete pose. The same intended action.<br>One portrait. No instructions. No target pose.</p>
-        <div class="hero-actions"><a class="button primary" href="#paper">Discover PoseCue <span aria-hidden="true">+</span></a><a class="text-link" href="#method">Behind the method</a></div>
+        <div class="hero-actions"><a class="button primary" href="#intro-figure">Discover PoseCue <span aria-hidden="true">+</span></a><a class="text-link" href="#method">Behind the method</a></div>
       </div>
       <div class="hero-stage" aria-label="PoseCue results preview">
         <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
@@ -45,11 +82,7 @@
       </div>
     </section>
 
-    <section class="paper-front" id="paper" aria-labelledby="paper-title">
-      <div class="front-heading">
-        <h1 id="paper-title"><span>PoseCue</span>: Beyond the Snapshot with<br> <b class="title-phrase">Intent-Grounded</b> Human Pose Editing</h1>
-        <p class="authors"><span>Shichen Huang<sup>1</sup></span> <span>Renlong Wu<sup>1</sup></span> <span>Bobin Liu<sup>1</sup></span> <span>Hanming Yin<sup>1</sup></span> <span>Shenghao Lin<sup>2</sup></span> <span>Qi Du<sup>2</sup></span> <span>Libo Hao<sup>2</sup></span> <span>Hongzhi Zhang<sup>1</sup></span> <span>Wangmeng Zuo<sup>1,*</sup></span></p><p class="affiliations"><sup>1</sup> Harbin Institute of Technology<br><sup>2</sup> China Mobile Communications Company Limited Research Institute</p><p class="corresponding">* Corresponding author</p>
-      </div>
+    <section class="paper-figure" aria-label="PoseCue overview">
       <figure id="intro-figure">
         <button class="intro-frame" type="button" aria-label="Enlarge the full PoseCue overview" data-zoom="assets/intro.webp" data-caption="PoseCue · Refining a jump while preserving the intended motion">
           <img src="assets/intro.webp" width="4000" height="2262" loading="lazy" alt="Three editing methods change the arm gesture or the jump. PoseCue learns how poses evolve in videos and uses a predicted skeleton to bend the knees while keeping the hands clasped.">
